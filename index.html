@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monocle: use the phone you own as a VR headset</title>
+<meta name="description" content="Monocle turns the phone you already own into a VR headset. Your computer does the work, a cable joins them, and ordinary cameras follow your body. Free and open source.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="img/icon-512.png" type="image/png">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Monocle, top of page"><img src="img/icon-512.png" alt="" width="32" height="32"><span>MONOCLE</span></a>
+    <nav class="main" aria-label="Main">
+      <a href="#setup">Set up</a>
+      <a href="#how">How it works</a>
+      <a href="#limits">Honest limits</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="#help">Help</a>
+      <a href="patch-notes.html">Patch notes</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. Phone first: the download button is the first thing on a phone. -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Free and open source</p>
+      <h1>Escape the chains of reality.</h1>
+      <p class="lead">Monocle turns the phone you already own into a VR headset. Your computer does the hard work, a cable joins them, and ordinary cameras follow your body.</p>
+
+      <!-- Android phone: the button -->
+      <div class="phone-only">
+        <a class="btn primary block" data-apk href="downloads/Monocle.apk" download>Download the phone app</a>
+        <p class="meta">Android. Version <span data-version>0.1.0</span>, <span data-apk-mb>47.5</span> MB. After it downloads, open the file and follow <a href="#setup">the four steps below</a>.</p>
+      </div>
+
+      <!-- iPhone -->
+      <div class="notice" id="ios-msg" hidden>
+        <strong>Monocle is for Android phones for now.</strong> Open this page on an Android phone, or on a computer, to download.
+      </div>
+
+      <!-- Computer: show the code -->
+      <div class="desk-only">
+        <a class="btn primary" href="#phone-code">Get the phone app</a>
+        <a class="btn ghost" href="#computer">Get the Windows program</a>
+        <p class="meta">You need both: the phone app and the Windows program.</p>
+      </div>
+    </div>
+
+    <div class="card qrbox desk-only" id="phone-code">
+      <h2 style="font-size:1.2rem">Scan with your phone</h2>
+      <img class="qr" src="img/qr.svg" alt="Code that opens this page on your phone" width="176" height="176">
+      <p id="qr-missing" class="meta" hidden>Open this page on your phone: <span class="mono" data-site-url></span></p>
+      <p class="meta">Your phone opens this page. Tap <strong>Download the phone app</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="setup">
+  <div class="wrap">
+    <p class="eyebrow">Set up</p>
+    <h2>Four steps on your phone</h2>
+    <p class="lead">Android only for now. Takes about five minutes. Nothing is installed from the Play Store yet, so your phone will ask a few extra questions. They are normal.</p>
+    <ol class="steps">
+      <li>
+        <h3>Download and open the file</h3>
+        <p>Tap <strong>Download the phone app</strong> above. When it finishes, tap <strong>Open</strong> on the download notice, or open your <strong>Downloads</strong> folder and tap <code>Monocle.apk</code>.</p>
+      </li>
+      <li>
+        <h3>Allow installing from your browser</h3>
+        <p>Android asks "For your security, your phone is not allowed to install unknown apps from this source". Tap <strong>Settings</strong>, switch on <strong>Allow from this source</strong> for the browser you used, then go back. You can switch it off again afterwards.</p>
+      </li>
+      <li>
+        <h3>Install, even if Play Protect worries</h3>
+        <p>Your phone may say the app is unrecognised, because Monocle is new and not in the Play Store. Tap <strong>Install anyway</strong> (or <strong>More details</strong>, then <strong>Install anyway</strong>). Check the file's fingerprint if you like: see <a href="#check">Check your download</a>.</p>
+      </li>
+      <li>
+        <h3>Open Monocle and follow it</h3>
+        <p>The app walks you through the rest: your computer, the cable and USB tethering. Each step ticks itself when it works.</p>
+      </li>
+    </ol>
+    <p class="meta">Some phone makers (for example Xiaomi) add questions about background activity or battery. Allow "no restrictions" for Monocle if asked, or the connection may drop when the screen locks.</p>
+  </div>
+</section>
+
+<section id="computer">
+  <div class="wrap">
+    <p class="eyebrow">Your computer</p>
+    <h2>The Windows program</h2>
+    <p class="lead">It does the drawing, finds your phone, and follows your body with your cameras.</p>
+    <div class="grid two">
+      <div class="card">
+        <h3>Download</h3>
+        <p><a class="btn primary" data-win href="downloads/Monocle-windows.zip" download>Download for Windows</a></p>
+        <p class="meta">Version <span data-version>0.1.0</span>, <span data-win-mb>34.6</span> MB zip. Unzip it, open <code>Monocle.exe</code>.</p>
+      </div>
+      <div class="card">
+        <h3>What your computer needs</h3>
+        <ul>
+          <li>Windows 11.</li>
+          <li>A graphics card that can encode video (tested on an NVIDIA GeForce RTX 3050).</li>
+          <li>A USB cable that carries data, in any USB port (USB-A or USB-C).</li>
+          <li>Optional: a webcam, or two, to follow your hands and body.</li>
+        </ul>
+        <p class="meta">The exact minimum is not known yet. We will publish measured figures, not guesses.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Your computer works. Your phone shows.</h2>
+    <div class="grid three">
+      <div class="card"><h3>1. Phone as headset</h3><p>Put your phone in a cheap viewer. It shows the picture and turns your view as you turn your head.</p></div>
+      <div class="card"><h3>2. Computer does the work</h3><p>Your computer draws the room and sends 30 new pictures a second over a USB cable. The phone redraws faster to follow your head.</p></div>
+      <div class="card"><h3>3. Cameras follow you</h3><p>One webcam follows your hands and arms. Two or more add depth, so you can walk around your own space.</p></div>
+    </div>
+    <p>Everything works with what you already own. You can use hands, mouse, or a game pad, seated or standing, with one hand or two.</p>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <p class="eyebrow">Honest limits</p>
+    <h2>What Monocle does not do yet</h2>
+    <div class="notice">
+      <p><strong>Not yet tried on a real phone.</strong> Version <span data-version>0.1.0</span> has only run on an Android emulator. The first real-phone test is planned for about the end of December 2026. Expect faults, and tell us.</p>
+    </div>
+    <ul>
+      <li><strong>30 new pictures a second.</strong> That is below what VR headsets normally use, and some people feel unwell. Keep first sessions short and stop if you feel sick.</li>
+      <li><strong>Not every game will work.</strong> We will test games and say which work. Nothing is promised.</li>
+      <li><strong>Android only,</strong> and USB tethering only for now.</li>
+      <li><strong>Phones that get hot.</strong> Keep the phone plugged in and out of the sun. Monocle will warn you and lower the picture quality before the phone overheats (planned).</li>
+      <li><strong>Your name and trade mark.</strong> "Monocle" is a working name and may change.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="check">
+  <div class="wrap">
+    <h2>Check your download</h2>
+    <p>These fingerprints (SHA-256) let you confirm the file is the one we built. On Windows, run <code>Get-FileHash &lt;file&gt;</code> in PowerShell and compare.</p>
+    <div class="table-wrap"><table>
+      <tr><th>File</th><th>SHA-256</th></tr>
+      <tr><td>Monocle.apk (phone)</td><td class="mono" id="sha-apk" data-apk-sha></td></tr>
+      <tr><td>Monocle-windows.zip</td><td class="mono" id="sha-win" data-win-sha></td></tr>
+    </table></div>
+  </div>
+</section>
+
+<section id="roadmap">
+  <div class="wrap">
+    <p class="eyebrow">Roadmap</p>
+    <h2>Where Monocle has been and where it is going</h2>
+    <p class="lead">No dates are promised. "Built" means written and tested with stand-ins, not yet on real hardware.</p>
+
+    <div class="card" style="margin:1rem 0">
+      <h3>Next update</h3>
+      <p><span class="status s-now">Next</span> The first real-phone test (planned for about 30 December 2026), then fixes from it. A new version will be posted in the <a href="patch-notes.html">patch notes</a> with what changed. No release date is promised yet.</p>
+    </div>
+
+    <div class="ver"><span class="tag">1.0</span><h3>Bring one person into VR</h3></div>
+    <ul class="timeline">
+      <li class="now"><strong>Phone link <span class="status s-built">Built, not on a real phone</span></strong><span class="what">Phone app, computer program, USB tethering, 30 pictures a second.</span></li>
+      <li><strong>One camera: hands and head <span class="status s-part">Partly tested</span></strong><span class="what">Hands and arms pass on a real webcam. The head marker is not tried yet.</span></li>
+      <li><strong>Several cameras and walking <span class="status s-built">Built, never on real cameras</span></strong><span class="what">Two to four cameras for 3D motion and walking in your own space.</span></li>
+      <li><strong>The room <span class="status s-part">Being polished</span></strong><span class="what">A bedroom you arrive in, with hands, buttons, a TV, a globe and things to pick up.</span></li>
+      <li><strong>Your computer in VR <span class="status s-part">Partly built</span></strong><span class="what">Your real desktop and extra virtual monitors in the room; typing without a real keyboard.</span></li>
+      <li><strong>Looking after you <span class="status s-plan">Planned</span></strong><span class="what">Phone heat advice, a quiet phone, notifications and calls in VR, few simple settings, a fix-it helper, comfort for seated and one-handed play, break reminders.</span></li>
+      <li><strong>Steam VR games <span class="status s-plan">Planned</span></strong><span class="what">Play VR games without owning a headset. Which games work will be tested, not promised.</span></li>
+      <li><strong>Your things in the room <span class="status s-plan">Planned</span></strong><span class="what">Folders as filing folders, music as records, films as tapes, consoles and emulators.</span></li>
+      <li><strong>Your own room <span class="status s-plan">Planned</span></strong><span class="what">Your own space with your own models and animations, simple or complex.</span></li>
+      <li><strong>This website <span class="status s-now">Building</span></strong></li>
+      <li><strong>Installer and public release <span class="status s-plan">Planned</span></strong></li>
+      <li><strong>Faster, lighter, quicker to open <span class="status s-plan">Last step</span></strong><span class="what">Same features, smaller and smoother, opening quickly.</span></li>
+    </ul>
+
+    <div class="ver"><span class="tag">2.0</span><h3>Bring people together</h3></div>
+    <ul class="timeline">
+      <li><strong>Screen mode <span class="status s-plan">Planned</span></strong><span class="what">Use Monocle without a headset on a TV, with a joystick or one hand, and a fitness mode.</span></li>
+      <li><strong>Scan your room <span class="status s-plan">Planned</span></strong><span class="what">Your cameras find a safe place to walk and guide you to clear it.</span></li>
+      <li><strong>Friends, by a link <span class="status s-plan">Planned</span></strong><span class="what">Add a friend with a code, invite, walk in, play. Visit each other's rooms. No online for under 18s.</span></li>
+      <li><strong>Play together from far away <span class="status s-plan">Planned</span></strong><span class="what">A friend joins your computer and plays a two-player game with their own controller.</span></li>
+      <li><strong>Easy VR multiplayer <span class="status s-plan">Planned</span></strong></li>
+      <li><strong>Age check <span class="status s-plan">Last step of 2.0</span></strong><span class="what">A proper age check before online features are switched on.</span></li>
+    </ul>
+
+    <div class="ver"><span class="tag">3.0</span><h3>Streamers, characters and sharing a room</h3></div>
+    <ul class="timeline">
+      <li><strong>Streamer mode <span class="status s-idea">Idea</span></strong><span class="what">OBS, Discord, Steam, Twitch and YouTube Live, with Monocle keeping out of the way.</span></li>
+      <li><strong>Drawing where you look <span class="status s-idea">Idea</span></strong><span class="what">Full detail near you, less far away and behind you.</span></li>
+      <li><strong>Custom characters <span class="status s-idea">Idea</span></strong><span class="what">Make your own, or bring a model with its animations.</span></li>
+      <li><strong>A freedom sandbox <span class="status s-idea">Idea</span></strong><span class="what">Build almost anything, like Garry's Mod. Some freedoms are for 18 and over.</span></li>
+      <li><strong>Two people, one room <span class="status s-idea">Idea</span></strong><span class="what">Two phones on one computer in the same real room. The biggest 3.0 job.</span></li>
+      <li><strong>Watch together <span class="status s-idea">Idea</span></strong></li>
+      <li><strong>Better tracking <span class="status s-idea">Idea</span></strong><span class="what">Models trained for steadier movement.</span></li>
+      <li><strong>Kinect at home <span class="status s-idea">Idea</span></strong><span class="what">Fitness and mini games on a TV.</span></li>
+      <li><strong>Discord and Steam sign-in <span class="status s-idea">Idea</span></strong></li>
+    </ul>
+
+    <div class="ver"><span class="tag">4.0</span><h3>A network of worlds</h3></div>
+    <ul class="timeline">
+      <li><strong>The house network <span class="status s-idea">Idea</span></strong><span class="what">Friends' worlds that stay open while their computers are on, with permissions you control. A first step toward the shared VR worlds of fiction.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="help">
+  <div class="wrap">
+    <p class="eyebrow">Help</p>
+    <h2>Questions</h2>
+    <details><summary>The app will not install.</summary><p>Make sure you allowed installs from your browser (step 2). If it says "app not installed", delete the downloaded file and download it again, then check the fingerprint above.</p></details>
+    <details><summary>Where do I switch on USB tethering?</summary><p>Plug the phone into the computer first, because the switch stays grey without a cable. Then open Settings, search for "tethering", and switch on <strong>USB tethering</strong>. Some phones call it Hotspot and tethering. Switch it on again after you unplug.</p></details>
+    <details><summary>Which USB port and cable?</summary><p>Any USB port should work, USB-A or USB-C. The cable must carry data, not only power. If the phone charges but nothing connects, try another cable.</p></details>
+    <details><summary>My phone gets hot.</summary><p>Keep it plugged in, take off any thick case, and keep it out of the sun. Stop and let it cool if it is hot to touch.</p></details>
+    <details><summary>I feel sick.</summary><p>Stop straight away and rest. Keep sessions short. Monocle runs at 30 new pictures a second, which some people find hard.</p></details>
+    <details><summary>Is it safe to install?</summary><p>You are installing an app that is not from a store. Only download it from this page, and check the fingerprint. Source code will be public so anyone can read what it does.</p></details>
+    <details><summary>How do I report a fault?</summary><p>A page for reports will be linked here with the public release. For now, tell the person who gave you the link.</p></details>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <p class="eyebrow">About</p>
+    <h2>Why Monocle exists</h2>
+    <p>VR costs a lot, and rising prices keep many people out. Monocle uses what people already have: a phone, a computer, a cable and a webcam. It is free, with no paid tier. It is built to be simple enough for anyone to set up.</p>
+    <p><strong>Licence:</strong> open source (Apache-2.0 planned; to be confirmed when the source is published). Fonts are Inter and JetBrains Mono under the SIL Open Font License.</p>
+    <h3 id="privacy">Privacy</h3>
+    <p>This website uses no cookies, no tracking and no analytics, and asks for no details. The app keeps everything on your devices: your camera pictures never leave your computer, and the phone and computer talk only over your cable.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Monocle <span data-version>0.1.0</span>. "Monocle" is a working name.</div>
+    <div><a href="patch-notes.html">Patch notes</a> &middot; <a href="#privacy">Privacy</a> &middot; <a href="#top">Back to the top</a></div>
+  </div>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/site.js"></script>
+<script>
+  // iPhone and iPad: say so instead of offering an Android file.
+  if (/iPhone|iPad|iPod/i.test(navigator.userAgent)) { var m = document.getElementById("ios-msg"); if (m) m.hidden = false; }
+</script>
+</body>
+</html>
